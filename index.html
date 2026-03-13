@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>peep | devops</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background: #1a1a1a;
+            color: #c0c0c0;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #555;
+        }
+
+        h1 {
+            font-size: 1.4rem;
+            color: #888;
+            margin-bottom: 5px;
+            font-weight: normal;
+        }
+
+        h1 span {
+            color: #fff;
+        }
+
+        .tagline {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .contact {
+            margin-top: 15px;
+            font-size: 0.85rem;
+        }
+
+        .contact a {
+            color: #888;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        .contact a:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            font-size: 1rem;
+            color: #888;
+            margin-bottom: 15px;
+            font-weight: normal;
+        }
+
+        h2::before {
+            content: '$ ';
+            color: #555;
+        }
+
+        p {
+            font-size: 0.9rem;
+            text-align: justify;
+        }
+
+        .skills-list {
+            list-style: none;
+            font-size: 0.85rem;
+        }
+
+        .skills-list li {
+            padding: 4px 0;
+            color: #999;
+        }
+
+        .skills-list li::before {
+            content: '- ';
+            color: #555;
+        }
+
+        .skills-inline {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 0.85rem;
+        }
+
+        .skills-inline span {
+            background: #252525;
+            padding: 3px 8px;
+            color: #888;
+        }
+
+        .job {
+            margin-bottom: 25px;
+            padding-left: 15px;
+            border-left: 2px solid #333;
+        }
+
+        .job-title {
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        .job-company {
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        .job-period {
+            color: #555;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+        }
+
+        .job ul {
+            list-style: none;
+            font-size: 0.85rem;
+            color: #888;
+        }
+
+        .job li {
+            padding: 3px 0;
+            padding-left: 15px;
+            position: relative;
+        }
+
+        .job li::before {
+            content: '>';
+            position: absolute;
+            left: 0;
+            color: #555;
+        }
+
+        .project {
+            background: #222;
+            padding: 15px;
+            font-size: 0.85rem;
+        }
+
+        .project-title {
+            color: #aaa;
+            margin-bottom: 8px;
+        }
+
+        .project p {
+            color: #888;
+            text-align: left;
+        }
+
+        .project-tags {
+            margin-top: 10px;
+        }
+
+        .project-tags span {
+            background: #2a2a2a;
+            padding: 2px 6px;
+            color: #666;
+            font-size: 0.8rem;
+            margin-right: 5px;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px dashed #555;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #555;
+        }
+
+        .cursor::after {
+            content: '_';
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 20px 15px; }
+            h1 { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>hi, i'm <span>peep</span><span class="cursor"></span></h1>
+            <p class="tagline">devops / platform engineer</p>
+            <div class="contact">
+                <a href="mailto:goosehell6969@gmail.com">goosehell6969@gmail.com</a>
+                <a href="https://t.me/MyNameIsPeep" target="_blank">@MyNameIsPeep</a>
+                <a href="https://github.com/MyNameIsPeep" target="_blank">github</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>about</h2>
+            <p>
+                devops engineer с опытом построения и автоматизации инфраструктуры. 
+                работаю с kubernetes, ci/cd, мониторингом. стремлюсь к простым и 
+                надёжным решениям. учусь постоянно.
+            </p>
+        </section>
+
+        <section>
+            <h2>skills</h2>
+            <ul class="skills-list">
+                <li>linux (debian, rhel, ubuntu)</li>
+                <li>kubernetes / docker / docker-compose</li>
+                <li>ci/cd (gitlab ci, github actions, jenkins)</li>
+                <li>ansible / bash / powershell</li>
+                <li>prometheus / grafana / zabbix / elk</li>
+                <li>nginx / traefik / haproxy</li>
+                <li>proxmox / vmware / hyper-v</li>
+                <li>keycloak / authentik / active directory</li>
+                <li>ceph / minio</li>
+                <li>mikrotik / cloudflare / vpn</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>experience</h2>
+            
+            <div class="job">
+                <div class="job-title">devops engineer (bi team)</div>
+                <div class="job-company">raiffaisen bank</div>
+                <div class="job-period">2025</div>
+                <ul>
+                    <li>оптимизация gitlab ci пайплайнов, sonarqube</li>
+                    <li>k8s: vpa, hpa, oomkilled troubleshooting</li>
+                    <li>интеграция kube events в clmp</li>
+                    <li>бот в mattermost для уведомлений о деплоях</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-title">devops engineer (ai solutions)</div>
+                <div class="job-company">deeplay.io</div>
+                <div class="job-period">2025</div>
+                <ul>
+                    <li>деплой llm в kubernetes</li>
+                    <li>jenkins ci/cd, ansible roles</li>
+                    <li>мониторинг: prometheus, grafana, zabbix</li>
+                    <li>elk stack, keycloak, cloudflare</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-title">support l2</div>
+                <div class="job-company">deeplay.io</div>
+                <div class="job-period">2024 — 2025</div>
+                <ul>
+                    <li>триаж инцидентов, деплой в k8s</li>
+                    <li>ansible, github actions</li>
+                    <li>vpn, docker-compose</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-title">system administrator</div>
+                <div class="job-company">ключавто</div>
+                <div class="job-period">2023 — 2024</div>
+                <ul>
+                    <li>windows server, active directory</li>
+                    <li>mikrotik, d-link, vlan, vpn</li>
+                    <li>l2/l3 поддержка</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>projects</h2>
+            <div class="project">
+                <div class="project-title">homelab proxmox cluster</div>
+                <p>4 ноды, ceph, minio, gitlab, keycloak. всё на ansible.</p>
+                <div class="project-tags">
+                    <span>proxmox</span>
+                    <span>ceph</span>
+                    <span>minio</span>
+                    <span>ansible</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>education</h2>
+            <p style="color: #888;">
+                информационная безопасность автоматизированных систем<br>
+                <span style="color: #555; font-size: 0.85rem;">среднее специальное</span>
+            </p>
+        </section>
+
+        <footer>
+            <p>© 2026 peep. just doing my job.</p>
+        </footer>
+    </div>
+</body>
+</html>
